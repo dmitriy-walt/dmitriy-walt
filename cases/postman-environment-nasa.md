@@ -26,6 +26,7 @@ To extract the ID from the response body and save it to the environment, I wrote
 ```javascript
 const jsonData = pm.response.json();
 pm.environment.set("APOD-POST-ID", jsonData[0].post_id);
+```
 
 ### 4. Verifying the Variable
 
