@@ -78,6 +78,7 @@ Here are the bugs I found and my QA activities on live projects during volunteer
 *   **[Git Basics & Version Control](./cases/git-basics.md)** — Practiced Git workflows: initialized repos, made commits, created branches, and pushed changes to GitHub.
 *   **[HTML Structure & Web Basics](./cases/html-structure-and-Git-Branching.md)** — Created a multi-page "About Me" website using pure HTML5 (no CSS), strictly following the required folder hierarchy and Git branching workflow.
 *   **[Personal QA Practice (Confluence & AI)](./cases/personal-qa-practice-confluence.md)** — Simulated a real QA workflow in Confluence: wrote a test case, logged a bug report, and linked them for traceability. Used the RTF (Role, Task, Format) prompt formula with AI to generate professional templates.
+*   **[Postman Environment Variables](./cases/postman-environment-nasa.md)** — Practiced extracting data from API responses and saving it to Environment Variables for request chaining
 *   **[Testiny](#)** — Executing test runs and documenting bugs in comments (with video evidence).
 
 </details>
